@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETAIntegration.API", "ETAIntegration.API\ETAIntegration.API.csproj", "{FE75BB6B-46A0-4938-8F24-245EB2C4D42B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETAIntegration.Shared", "ETAIntegration.Shared\ETAIntegration.Shared.csproj", "{BEFF3CB4-2F95-4EBD-8B88-04FF365F59BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE75BB6B-46A0-4938-8F24-245EB2C4D42B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE75BB6B-46A0-4938-8F24-245EB2C4D42B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE75BB6B-46A0-4938-8F24-245EB2C4D42B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE75BB6B-46A0-4938-8F24-245EB2C4D42B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEFF3CB4-2F95-4EBD-8B88-04FF365F59BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEFF3CB4-2F95-4EBD-8B88-04FF365F59BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEFF3CB4-2F95-4EBD-8B88-04FF365F59BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEFF3CB4-2F95-4EBD-8B88-04FF365F59BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {40F58160-653A-40E2-BD05-C1AF8C9AFA87}
+	EndGlobalSection
+EndGlobal
